@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f3f5f8;
+  background: #101827;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(ellipse at 50% 30%, #24375a 0, #101827 62%);
+}
+
+.card {
+  width: min(100%, 620px);
+  padding: clamp(28px, 7vw, 64px);
+  border: 1px solid #ffffff20;
+  border-radius: 24px;
+  background: #182337cc;
+  box-shadow: 0 24px 80px #0005;
+}
+
+.eyebrow { color: #8edbc1; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+h1 { margin: 12px 0; font: 700 clamp(2.4rem, 8vw, 4.5rem) 'Space Grotesk', sans-serif; letter-spacing: -0.06em; }
+.intro { max-width: 430px; color: #c1ccdc; line-height: 1.7; }
+button { margin-top: 20px; padding: 13px 20px; border: 0; border-radius: 10px; background: #8edbc1; color: #12201e; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #b0f0dc; }
+.hint { margin-top: 32px; color: #91a0b7; font-size: 0.88rem; }
+code { color: #b7c8ff; }
